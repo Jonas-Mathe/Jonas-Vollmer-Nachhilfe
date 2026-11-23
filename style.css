@@ -106,7 +106,7 @@ div:not(.mathe-container) {
     flex-direction: column;
     width: 100%;
     gap: 2rem;
-    padding: 40rem;
+    padding-right: 40rem;
     flex-grow: 1;
     background-color: white;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
