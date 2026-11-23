@@ -14,12 +14,14 @@ object-fit: contain;
 margin-right: auto;
 flex-grow: 1;
 padding: 5rem;
+display: flex,
 }
 
 div{
     display: flex;
     flex-grow: 1;
     padding: 40rem;
+    margin-right: auto;
 }
 
 button {
@@ -67,8 +69,7 @@ font: bold Arial, sans-serif;
     align-items: center;
     justify-content: center;
     color: #ffffff;
-    font-weight: bold;
-    font-size: 12px;
+    font-weight: bold;    
 }
 
 .progress-bar-small.hidden {
@@ -101,11 +102,8 @@ font: bold Arial, sans-serif;
     }
 }
 
-h2 {
- display: flex;
- gap: 10px; 
+h2 { 
  flex-direction: column;
- padding: 20px;
  margin: 20px 5px 20px 0px;
  align-items: flex-start;
  width: fit-content;
@@ -117,14 +115,12 @@ h2 {
 }
 
 h3 {
- padding: 20px;
  width: fit-content;
- border-radius: 5px;
+ border-radius: 2rem;
  background-color: #ffffff;
  box-shadow: 0 2px 4px #0000001a;
- font: bold 20px Arial, sans-serif;
- margin-right: auto;
- max-width: 100%;
+ font: bold  Arial, sans-serif;
+ flex-direction: column;
 }
 
 .weiter-container {
@@ -161,14 +157,13 @@ h3 {
 .mathe-container {
  display: flex;
  flex-direction: column;
- gap: 20px;
+ gap: 2rem;
  margin: 40px 0px 40px 0px;
- padding: 20px;
- border: none 2px;
+ border: none 2rem;
  border-radius: 5px;
  box-shadow: 0 2px 4px #0000001a;
- width: 30%;
- max-width: 100%;
+ width: 40rem;
+ max-width: 50rem;
 }
 
 button:hover {
@@ -176,8 +171,6 @@ button:hover {
 }
 
 .aufgabe {
-object-fit: contain;
-flex-grow: 1;
 border-radius: 5px;
 border: none 2px;
 background-color: #ffffff;
