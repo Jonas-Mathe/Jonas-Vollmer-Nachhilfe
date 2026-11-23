@@ -106,13 +106,14 @@ div:not(.mathe-container) {
     flex-direction: column;
     width: 100%;
     gap: 2rem;
-    padding: 1.5rem;
+    padding: 40rem;
+    flex-grow: 1;
     background-color: white;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 img, math-field {
-    max-width: 100%;
+    max-width: 60rem;
     height: auto;
 }
 
@@ -260,17 +261,6 @@ h1, h2, h3, p, li {
     margin: 0;
 }
 
-h1 {
-    font-size: 2.5rem;
-}
-
-h2 {
-    font-size: 1.875rem;
-}
-
-h3 {
-    font-size: 1.5625rem;
-}
 
 .rechnung,
 .knopf,

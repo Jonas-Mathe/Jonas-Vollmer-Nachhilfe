@@ -1,3 +1,8 @@
+
+html {
+    font-size: 1vw;
+}
+
 h1 {
  padding: 10rem;
  margin-right: auto;
@@ -17,11 +22,12 @@ padding: 5rem;
 display: flex,
 }
 
-div{
+div:not(.mathe-container){
     display: flex;
     flex-grow: 1;
     padding: 40rem;
     margin-right: auto;
+    max-width: 60rem;
 }
 
 button {
@@ -182,7 +188,4 @@ strong {
  color: #0000ff;
 }
 
-html {
-    font-size: 1vw;
-}
 
