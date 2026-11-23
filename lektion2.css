@@ -1,21 +1,28 @@
 h1 {
- padding: 20px;
- margin: 20px 5px 20px 0px;
+ padding: 10rem;
+ margin-right: auto;
  align-items: flex-start; 
- border: none 2px;
- border-radius: 5px;
+ border: none 1rem;
+ border-radius: 2rem;
  background-color: #add8e6;
- box-shadow: 0 2px 4px #0000001a;
+ box-shadow: 0 1rem 2rem #0000001a;
  font: bold 24px Arial, sans-serif;
 }
 
-div > * {
+div * {
 object-fit: contain;
+margin-right: auto;
+flex-grow: 1;
+padding: 5rem;
+}
+
+div{
+    display: flex;
+    flex-grow: 1;
+    padding: 40rem;
 }
 
 button {
-    padding: 10px 20px;
-    font-size: 16px;
     background-color: #007bff;
     color: white;
     border: none;
@@ -24,19 +31,18 @@ button {
     font-weight: bold;
     object-fit: contain;
     margin-right: auto;
-    width: 30%;
-    max-width: 80%;
+    width: 30rem;
+    max-width: 40rem;
 }
 
 
 
 p {
-padding: 20px;
-border: none 2px;
-border-radius: 5px;
+border: none 2rem;
+border-radius: 2rem;
 background-color: #ffffff;
 box-shadow: 0 2px 4px #0000001a;
-font: bold 24px Arial, sans-serif;
+font: bold Arial, sans-serif;
 }
 
 
@@ -181,5 +187,9 @@ margin-right: auto;
 strong {
  font-weight: bold;
  color: #0000ff;
+}
+
+img {
+    font: 1vw
 }
 
