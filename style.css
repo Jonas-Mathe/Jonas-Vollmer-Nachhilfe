@@ -129,10 +129,7 @@ button, .weiter-button {
     flex-grow: 1;
 }
 
-#ol_liste {
-font-size: 18px;
 
-}
 
 #jonas {
     text-align: center;
@@ -229,7 +226,7 @@ p.warning {
 }
 
 html {
-    font-size: 1.5vw;
+    font-size: 1vw;
     line-height: 1.5;
 }
 
