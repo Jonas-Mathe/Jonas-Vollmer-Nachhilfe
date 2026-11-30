@@ -100,7 +100,7 @@ body > div {
     margin: 0 auto 20px;
 }
 
-div:not(#rechnung) {
+div:not(#rechnung):not(.mathe-container) {
     display: flex;
     flex-direction: column;
     max-width: 40rem;
