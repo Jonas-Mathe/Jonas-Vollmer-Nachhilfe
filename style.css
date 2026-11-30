@@ -97,14 +97,13 @@ body {
 }
 
 body > div {
-    width: min(100%, 1100px);
     margin: 0 auto 20px;
 }
 
 div:not(.mathe-container) {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    max-width: 40rem;
     gap: 2rem;
     flex-grow: 1;
     background-color: white;
@@ -302,5 +301,9 @@ button,
 
 #johann {
 margin-right: auto;
+}
+
+img{
+    object-fit: contain;
 }
 
