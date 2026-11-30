@@ -149,3 +149,8 @@ button,
 @media (max-width: 768px) {
    .rechnung {}
 }
+
+math-field {
+    width: 100%;
+
+}
